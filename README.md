@@ -9,7 +9,15 @@
 <img src="https://github.com/user-attachments/assets/aa8a34e5-e881-49cd-a7a0-4fd4c083f1a9" width="500">
 
 
-| Column 1 Header | Column 2 Header |
+| <p align="center">
+<img src="https://github.com/user-attachments/assets/aa8a34e5-e881-49cd-a7a0-4fd4c083f1a9" width="500">
+
+ | <div align="center">
+  <a href="https://rentry.co/jeevassmalewife">COMMISIONS</a> •
+  <a href="https://github.com/G0reology">Main</a> •
+  <a href="https://organz.atabook.org/">ATA</a>
+</div>
+ |
 | :--- | :--- |
 
 
