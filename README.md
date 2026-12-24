@@ -6,7 +6,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F77C22&width=435&lines=my+moon..+my+moon+my+man" alt="Typing SVG" /></a>
 
 <p align="center">
-<img width="735" height="722" alt="Naruto💞__fliter--red-sunset-with-purple__channel--red__mode--normal" src="https://github.com/user-attachments/assets/ea9fdfba-17b7-49da-a0f4-ccb591d9f646" />
+<img width="736" height="736" alt="ㅤᛝ   𝄄   zeno remake ˚ 𝜗𝜚˚⋆｡☆ ↝ tsugino haru 𝆹𝅥 𝆭" src="https://github.com/user-attachments/assets/b90b49cd-383b-4d20-9a6a-2a2bc0623bd1" />
 
   
 <div align="center">
