@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=HARUT0SAKURAGI.visitor-badge&left_text=%E7%8B%90&left_color=%23c76523&right_color=%23f3a64f&format=true&radius=0" alt="visitor badge"/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=HumanC-SITE.visitor-badge&left_text=%E5%86%85%E8%87%93%E7%A0%B4%E8%A3%82&left_color=%23c4c4c4&right_color=%23999999&radius=0" alt="visitor badge"/>
 
 
 <p align="center">
