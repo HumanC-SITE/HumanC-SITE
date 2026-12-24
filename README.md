@@ -13,7 +13,7 @@
 
   
 <div align="center">
-  <a href="https://rentry.co/jeevassmalewife">COMMISIONS</a> •
+  <a href="https://rentry.co/jeevassmalewife">COMMISSIONS</a> •
   <a href="https://github.com/G0reology">Main</a> •
   <a href="https://organz.atabook.org/">ATA</a>
 </div>
