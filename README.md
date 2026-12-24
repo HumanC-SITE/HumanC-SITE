@@ -8,7 +8,12 @@
 <p align="center">
 <img src="https://github.com/user-attachments/assets/aa8a34e5-e881-49cd-a7a0-4fd4c083f1a9" width="500">
 
-| cat | Column 2 Header |
+
+| Column 1 Header | Column 2 Header |
+| :--- | :--- |
+| Row 1, Col 1 | Row 1, Col 2 |
+| Row 2, Col 1 | Row 2, Col 2 |
+
 
   
 <div align="center">
