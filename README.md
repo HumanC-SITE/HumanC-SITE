@@ -5,10 +5,62 @@
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&pause=998&color=6E6E6E&width=435&lines=its+not+fair!;its+not+fair!+its+not+fair!!;dont+leave+me;its+you+who+made+me+like+this;take+responsibility." alt="Typing SVG" /></a>
   
-<p align="center">
-<img src="https://github.com/user-attachments/assets/aa8a34e5-e881-49cd-a7a0-4fd4c083f1a9" width="500">
+<div align="center">
+
+<table>
+<tr>
+<td colspan="2" align="center">
+
+<!-- divider -->
+ ᡕᠵデᡁ╾━ (*^▽^*) ╾━╤デ╦︻
 
 
+</td>
+</tr>
+<tr>
+<td width="190" align="center" valign="middle">
+
+<!-- TOP LEFT-->
+<img src="https://github.com/user-attachments/assets/265bec26-c40a-4a24-837a-7b35c64cf3fd" width="700">
+
+<td width="800" align="left" valign="middle">
+
+<!-- TOP RIGHTO 1 -->
+Tsugino is me irl btw
+
+</td>
+</tr>
+<tr>
+<td width="800" align="left" valign="middle">
+
+<!-- BOTTOM LEFT: BIO 2 -->
+
+<div align="center">
+  <a href="https://rentry.co/jeevassmalewife">COMMISSIONS</a> •
+  <a href="https://github.com/G0reology">Main</a> •
+  <a href="https://organz.atabook.org/">ATA</a>
+</div>
+
+
+</td>
+<td width="200" align="center" valign="middle">
+
+<!-- BOTTOM RIGHT: CHARACTER 2 -->
+<img src="https://github.com/user-attachments/assets/dee8183e-a025-40fc-a7ed-506995d49f1c" width="500">
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<!-- BOTTOM ORNAMENTAL DIVIDER -->
+ ᡕᠵデᡁ╾━ (*^▽^*) ╾━╤デ╦︻
+
+</td>
+</tr>
+</table>
+
+</div>
 
 
   
