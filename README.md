@@ -10,13 +10,12 @@
  ᡕᠵデᡁ╾━ (*^▽^*) ╾━╤デ╦︻
 
 
-</td>
 </tr>
 <tr>
 <td width="190" align="center" valign="middle">
 
 <!-- TOP LEFT-->
-<img src="https://github.com/user-attachments/assets/265bec26-c40a-4a24-837a-7b35c64cf3fd" width="700">
+<img src="https://github.com/user-attachments/assets/8a7250bb-a93f-42f6-a9f6-a3496915f357" width="700">
 
 <td width="800" align="left" valign="middle">
 
