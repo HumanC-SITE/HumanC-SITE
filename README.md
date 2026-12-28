@@ -24,7 +24,9 @@
 <td width="800" align="left" valign="middle">
 
 <!-- TOP RIGHTO 1 -->
-Tsugino is me irl btw
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Caveat&pause=1000&color=F7A113&width=435&lines=Why...+It's+unfair!!!+It's+not+fair!!!;Don't%2C+don't+leave+me!!!+It's+you+;who+made+me+like+this;+take+responsibility!!!+" alt="Typing SVG" /></a>
+
 
 </td>
 </tr>
