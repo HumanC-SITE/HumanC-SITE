@@ -1,9 +1,6 @@
 <p align="center">
 <img src="https://visitor-badge.laobi.icu/badge?page_id=HumanC-SITE.visitor-badge&left_text=%C9%AA%C9%B4%EA%9C%B0%E1%B4%87%E1%B4%84%E1%B4%9B%E1%B4%87%E1%B4%85&left_color=%23f7cf0d&right_color=%23f87e0d&radius=0" alt="visitor badge"/>
   
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Caveat&pause=1000&color=F7A113&width=435&lines=Why...+It's+unfair!!!+It's+not+fair!!!;Don't%2C+don't+leave+me!!!+It's+you+;who+made+me+like+this;+take+responsibility!!!+" alt="Typing SVG" /></a>
-<div align="center">
 
 <table>
 <tr>
