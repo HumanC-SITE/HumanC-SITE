@@ -38,11 +38,12 @@
 </div>
 
 
+
 </td>
 <td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
-<img src="https://github.com/user-attachments/assets/dee8183e-a025-40fc-a7ed-506995d49f1c" width="500">
+<img src="https://github.com/user-attachments/assets/8e90630b-53f7-4886-9fc8-910fb0d92260" width="500">
 
 </td>
 </tr>
